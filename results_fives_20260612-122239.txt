@@ -1,0 +1,900 @@
+[epoch: 0]
+train_loss: 1.0351
+lr: 0.010000
+dice coefficient: 0.754
+global correct: 97.3
+average row correct: ['99.3', '71.9']
+IoU: ['97.2', '65.6']
+mean IoU: 81.4
+
+[epoch: 1]
+train_loss: 0.4568
+lr: 0.009909
+dice coefficient: 0.814
+global correct: 97.7
+average row correct: ['98.7', '85.5']
+IoU: ['97.6', '72.8']
+mean IoU: 85.2
+
+[epoch: 2]
+train_loss: 0.3918
+lr: 0.009818
+dice coefficient: 0.824
+global correct: 98.0
+average row correct: ['99.1', '82.8']
+IoU: ['97.8', '74.4']
+mean IoU: 86.1
+
+[epoch: 3]
+train_loss: 0.3660
+lr: 0.009727
+dice coefficient: 0.865
+global correct: 98.5
+average row correct: ['99.4', '86.6']
+IoU: ['98.4', '79.9']
+mean IoU: 89.1
+
+[epoch: 4]
+train_loss: 0.3511
+lr: 0.009636
+dice coefficient: 0.859
+global correct: 98.4
+average row correct: ['99.6', '83.8']
+IoU: ['98.3', '79.3']
+mean IoU: 88.8
+
+[epoch: 5]
+train_loss: 0.3377
+lr: 0.009544
+dice coefficient: 0.874
+global correct: 98.5
+average row correct: ['99.3', '88.7']
+IoU: ['98.4', '80.9']
+mean IoU: 89.6
+
+[epoch: 6]
+train_loss: 0.3275
+lr: 0.009453
+dice coefficient: 0.855
+global correct: 98.4
+average row correct: ['99.6', '83.2']
+IoU: ['98.3', '78.9']
+mean IoU: 88.6
+
+[epoch: 7]
+train_loss: 0.3159
+lr: 0.009361
+dice coefficient: 0.870
+global correct: 98.5
+average row correct: ['99.4', '86.7']
+IoU: ['98.4', '80.6']
+mean IoU: 89.5
+
+[epoch: 8]
+train_loss: 0.3129
+lr: 0.009270
+dice coefficient: 0.880
+global correct: 98.6
+average row correct: ['99.4', '88.7']
+IoU: ['98.6', '82.3']
+mean IoU: 90.4
+
+[epoch: 9]
+train_loss: 0.3119
+lr: 0.009178
+dice coefficient: 0.883
+global correct: 98.6
+average row correct: ['99.2', '90.6']
+IoU: ['98.5', '82.2']
+mean IoU: 90.4
+
+[epoch: 10]
+train_loss: 0.3074
+lr: 0.009086
+dice coefficient: 0.884
+global correct: 98.7
+average row correct: ['99.5', '88.4']
+IoU: ['98.6', '82.7']
+mean IoU: 90.6
+
+[epoch: 11]
+train_loss: 0.3066
+lr: 0.008994
+dice coefficient: 0.852
+global correct: 98.2
+average row correct: ['99.0', '87.9']
+IoU: ['98.1', '77.9']
+mean IoU: 88.0
+
+[epoch: 12]
+train_loss: 0.2999
+lr: 0.008902
+dice coefficient: 0.872
+global correct: 98.6
+average row correct: ['99.5', '86.1']
+IoU: ['98.5', '81.1']
+mean IoU: 89.8
+
+[epoch: 13]
+train_loss: 0.2932
+lr: 0.008810
+dice coefficient: 0.879
+global correct: 98.6
+average row correct: ['99.4', '88.2']
+IoU: ['98.5', '81.7']
+mean IoU: 90.1
+
+[epoch: 14]
+train_loss: 0.2918
+lr: 0.008718
+dice coefficient: 0.864
+global correct: 98.3
+average row correct: ['99.2', '87.2']
+IoU: ['98.2', '78.9']
+mean IoU: 88.6
+
+[epoch: 15]
+train_loss: 0.2911
+lr: 0.008625
+dice coefficient: 0.887
+global correct: 98.7
+average row correct: ['99.4', '89.4']
+IoU: ['98.6', '83.0']
+mean IoU: 90.8
+
+[epoch: 16]
+train_loss: 0.2884
+lr: 0.008533
+dice coefficient: 0.894
+global correct: 98.8
+average row correct: ['99.4', '90.4']
+IoU: ['98.7', '83.8']
+mean IoU: 91.2
+
+[epoch: 17]
+train_loss: 0.2872
+lr: 0.008440
+dice coefficient: 0.869
+global correct: 98.6
+average row correct: ['99.7', '84.1']
+IoU: ['98.5', '80.7']
+mean IoU: 89.6
+
+[epoch: 18]
+train_loss: 0.2835
+lr: 0.008348
+dice coefficient: 0.875
+global correct: 98.5
+average row correct: ['99.2', '89.1']
+IoU: ['98.3', '80.4']
+mean IoU: 89.4
+
+[epoch: 19]
+train_loss: 0.2808
+lr: 0.008255
+dice coefficient: 0.888
+global correct: 98.7
+average row correct: ['99.4', '89.8']
+IoU: ['98.6', '83.0']
+mean IoU: 90.8
+
+[epoch: 20]
+train_loss: 0.2831
+lr: 0.008162
+dice coefficient: 0.885
+global correct: 98.6
+average row correct: ['99.4', '89.3']
+IoU: ['98.6', '82.5']
+mean IoU: 90.5
+
+[epoch: 21]
+train_loss: 0.2753
+lr: 0.008069
+dice coefficient: 0.890
+global correct: 98.7
+average row correct: ['99.5', '89.2']
+IoU: ['98.7', '83.4']
+mean IoU: 91.0
+
+[epoch: 22]
+train_loss: 0.2720
+lr: 0.007976
+dice coefficient: 0.893
+global correct: 98.7
+average row correct: ['99.3', '91.6']
+IoU: ['98.6', '83.6']
+mean IoU: 91.1
+
+[epoch: 23]
+train_loss: 0.2776
+lr: 0.007882
+dice coefficient: 0.886
+global correct: 98.7
+average row correct: ['99.4', '89.3']
+IoU: ['98.6', '82.7']
+mean IoU: 90.7
+
+[epoch: 24]
+train_loss: 0.2703
+lr: 0.007789
+dice coefficient: 0.898
+global correct: 98.8
+average row correct: ['99.4', '91.0']
+IoU: ['98.7', '84.4']
+mean IoU: 91.6
+
+[epoch: 25]
+train_loss: 0.2695
+lr: 0.007696
+dice coefficient: 0.890
+global correct: 98.7
+average row correct: ['99.4', '89.4']
+IoU: ['98.6', '83.3']
+mean IoU: 91.0
+
+[epoch: 26]
+train_loss: 0.2649
+lr: 0.007602
+dice coefficient: 0.894
+global correct: 98.7
+average row correct: ['99.3', '91.4']
+IoU: ['98.7', '83.8']
+mean IoU: 91.2
+
+[epoch: 27]
+train_loss: 0.2673
+lr: 0.007508
+dice coefficient: 0.894
+global correct: 98.7
+average row correct: ['99.4', '90.1']
+IoU: ['98.7', '83.7']
+mean IoU: 91.2
+
+[epoch: 28]
+train_loss: 0.2640
+lr: 0.007414
+dice coefficient: 0.894
+global correct: 98.8
+average row correct: ['99.5', '89.4']
+IoU: ['98.7', '83.8']
+mean IoU: 91.2
+
+[epoch: 29]
+train_loss: 0.2606
+lr: 0.007320
+dice coefficient: 0.899
+global correct: 98.8
+average row correct: ['99.5', '89.4']
+IoU: ['98.7', '84.3']
+mean IoU: 91.5
+
+[epoch: 30]
+train_loss: 0.2587
+lr: 0.007226
+dice coefficient: 0.896
+global correct: 98.8
+average row correct: ['99.5', '89.3']
+IoU: ['98.7', '84.3']
+mean IoU: 91.5
+
+[epoch: 31]
+train_loss: 0.2571
+lr: 0.007132
+dice coefficient: 0.900
+global correct: 98.8
+average row correct: ['99.4', '91.2']
+IoU: ['98.8', '85.0']
+mean IoU: 91.9
+
+[epoch: 32]
+train_loss: 0.2563
+lr: 0.007037
+dice coefficient: 0.899
+global correct: 98.8
+average row correct: ['99.4', '90.7']
+IoU: ['98.7', '84.4']
+mean IoU: 91.6
+
+[epoch: 33]
+train_loss: 0.2545
+lr: 0.006943
+dice coefficient: 0.895
+global correct: 98.8
+average row correct: ['99.4', '91.1']
+IoU: ['98.7', '84.2']
+mean IoU: 91.4
+
+[epoch: 34]
+train_loss: 0.2524
+lr: 0.006848
+dice coefficient: 0.899
+global correct: 98.8
+average row correct: ['99.4', '91.5']
+IoU: ['98.7', '84.4']
+mean IoU: 91.6
+
+[epoch: 35]
+train_loss: 0.2509
+lr: 0.006753
+dice coefficient: 0.899
+global correct: 98.8
+average row correct: ['99.4', '91.2']
+IoU: ['98.8', '84.8']
+mean IoU: 91.8
+
+[epoch: 36]
+train_loss: 0.2503
+lr: 0.006658
+dice coefficient: 0.890
+global correct: 98.8
+average row correct: ['99.8', '86.4']
+IoU: ['98.7', '83.8']
+mean IoU: 91.3
+
+[epoch: 37]
+train_loss: 0.2470
+lr: 0.006563
+dice coefficient: 0.896
+global correct: 98.8
+average row correct: ['99.5', '90.5']
+IoU: ['98.7', '84.5']
+mean IoU: 91.6
+
+[epoch: 38]
+train_loss: 0.2471
+lr: 0.006467
+dice coefficient: 0.894
+global correct: 98.8
+average row correct: ['99.5', '89.8']
+IoU: ['98.7', '84.1']
+mean IoU: 91.4
+
+[epoch: 39]
+train_loss: 0.2469
+lr: 0.006372
+dice coefficient: 0.900
+global correct: 98.9
+average row correct: ['99.6', '89.8']
+IoU: ['98.8', '84.8']
+mean IoU: 91.8
+
+[epoch: 40]
+train_loss: 0.2446
+lr: 0.006276
+dice coefficient: 0.899
+global correct: 98.8
+average row correct: ['99.6', '89.6']
+IoU: ['98.8', '84.7']
+mean IoU: 91.7
+
+[epoch: 41]
+train_loss: 0.2428
+lr: 0.006180
+dice coefficient: 0.902
+global correct: 98.9
+average row correct: ['99.5', '90.8']
+IoU: ['98.8', '85.2']
+mean IoU: 92.0
+
+[epoch: 42]
+train_loss: 0.2407
+lr: 0.006084
+dice coefficient: 0.898
+global correct: 98.8
+average row correct: ['99.4', '90.9']
+IoU: ['98.7', '84.6']
+mean IoU: 91.6
+
+[epoch: 43]
+train_loss: 0.2394
+lr: 0.005988
+dice coefficient: 0.902
+global correct: 98.9
+average row correct: ['99.6', '89.3']
+IoU: ['98.8', '85.3']
+mean IoU: 92.0
+
+[epoch: 44]
+train_loss: 0.2381
+lr: 0.005892
+dice coefficient: 0.897
+global correct: 98.8
+average row correct: ['99.3', '92.4']
+IoU: ['98.7', '84.3']
+mean IoU: 91.5
+
+[epoch: 45]
+train_loss: 0.2377
+lr: 0.005795
+dice coefficient: 0.903
+global correct: 98.9
+average row correct: ['99.4', '91.5']
+IoU: ['98.8', '85.3']
+mean IoU: 92.0
+
+[epoch: 46]
+train_loss: 0.2355
+lr: 0.005699
+dice coefficient: 0.902
+global correct: 98.9
+average row correct: ['99.5', '91.0']
+IoU: ['98.8', '85.3']
+mean IoU: 92.1
+
+[epoch: 47]
+train_loss: 0.2337
+lr: 0.005602
+dice coefficient: 0.889
+global correct: 98.7
+average row correct: ['99.5', '88.8']
+IoU: ['98.6', '83.0']
+mean IoU: 90.8
+
+[epoch: 48]
+train_loss: 0.2304
+lr: 0.005505
+dice coefficient: 0.898
+global correct: 98.8
+average row correct: ['99.5', '90.4']
+IoU: ['98.7', '84.5']
+mean IoU: 91.6
+
+[epoch: 49]
+train_loss: 0.2331
+lr: 0.005408
+dice coefficient: 0.899
+global correct: 98.9
+average row correct: ['99.6', '89.7']
+IoU: ['98.8', '84.8']
+mean IoU: 91.8
+
+[epoch: 50]
+train_loss: 0.2290
+lr: 0.005310
+dice coefficient: 0.897
+global correct: 98.8
+average row correct: ['99.4', '90.8']
+IoU: ['98.7', '84.2']
+mean IoU: 91.5
+
+[epoch: 51]
+train_loss: 0.2272
+lr: 0.005212
+dice coefficient: 0.903
+global correct: 98.9
+average row correct: ['99.4', '91.4']
+IoU: ['98.8', '85.1']
+mean IoU: 91.9
+
+[epoch: 52]
+train_loss: 0.2256
+lr: 0.005115
+dice coefficient: 0.890
+global correct: 98.8
+average row correct: ['99.7', '87.3']
+IoU: ['98.7', '83.6']
+mean IoU: 91.2
+
+[epoch: 53]
+train_loss: 0.2270
+lr: 0.005017
+dice coefficient: 0.905
+global correct: 98.9
+average row correct: ['99.4', '91.8']
+IoU: ['98.8', '85.4']
+mean IoU: 92.1
+
+[epoch: 54]
+train_loss: 0.2238
+lr: 0.004918
+dice coefficient: 0.898
+global correct: 98.8
+average row correct: ['99.4', '90.8']
+IoU: ['98.7', '84.6']
+mean IoU: 91.7
+
+[epoch: 55]
+train_loss: 0.2245
+lr: 0.004820
+dice coefficient: 0.902
+global correct: 98.9
+average row correct: ['99.5', '91.2']
+IoU: ['98.8', '85.1']
+mean IoU: 92.0
+
+[epoch: 56]
+train_loss: 0.2229
+lr: 0.004721
+dice coefficient: 0.899
+global correct: 98.8
+average row correct: ['99.4', '91.0']
+IoU: ['98.8', '84.8']
+mean IoU: 91.8
+
+[epoch: 57]
+train_loss: 0.2216
+lr: 0.004622
+dice coefficient: 0.901
+global correct: 98.9
+average row correct: ['99.5', '90.3']
+IoU: ['98.8', '85.1']
+mean IoU: 92.0
+
+[epoch: 58]
+train_loss: 0.2213
+lr: 0.004523
+dice coefficient: 0.903
+global correct: 98.9
+average row correct: ['99.5', '91.3']
+IoU: ['98.8', '85.2']
+mean IoU: 92.0
+
+[epoch: 59]
+train_loss: 0.2263
+lr: 0.004424
+dice coefficient: 0.902
+global correct: 98.9
+average row correct: ['99.6', '89.7']
+IoU: ['98.8', '85.2']
+mean IoU: 92.0
+
+[epoch: 60]
+train_loss: 0.2199
+lr: 0.004324
+dice coefficient: 0.896
+global correct: 98.8
+average row correct: ['99.4', '91.3']
+IoU: ['98.7', '84.4']
+mean IoU: 91.6
+
+[epoch: 61]
+train_loss: 0.2175
+lr: 0.004224
+dice coefficient: 0.899
+global correct: 98.8
+average row correct: ['99.3', '91.8']
+IoU: ['98.7', '84.6']
+mean IoU: 91.7
+
+[epoch: 62]
+train_loss: 0.2155
+lr: 0.004124
+dice coefficient: 0.902
+global correct: 98.9
+average row correct: ['99.6', '90.1']
+IoU: ['98.8', '85.2']
+mean IoU: 92.0
+
+[epoch: 63]
+train_loss: 0.2177
+lr: 0.004023
+dice coefficient: 0.903
+global correct: 98.9
+average row correct: ['99.5', '90.7']
+IoU: ['98.8', '85.3']
+mean IoU: 92.1
+
+[epoch: 64]
+train_loss: 0.2128
+lr: 0.003923
+dice coefficient: 0.902
+global correct: 98.9
+average row correct: ['99.6', '89.7']
+IoU: ['98.8', '85.2']
+mean IoU: 92.0
+
+[epoch: 65]
+train_loss: 0.2135
+lr: 0.003822
+dice coefficient: 0.901
+global correct: 98.9
+average row correct: ['99.6', '89.2']
+IoU: ['98.8', '85.1']
+mean IoU: 91.9
+
+[epoch: 66]
+train_loss: 0.2122
+lr: 0.003720
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.6', '90.5']
+IoU: ['98.8', '85.5']
+mean IoU: 92.2
+
+[epoch: 67]
+train_loss: 0.2091
+lr: 0.003619
+dice coefficient: 0.901
+global correct: 98.9
+average row correct: ['99.5', '90.5']
+IoU: ['98.8', '85.1']
+mean IoU: 92.0
+
+[epoch: 68]
+train_loss: 0.2097
+lr: 0.003517
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.6', '90.0']
+IoU: ['98.8', '85.5']
+mean IoU: 92.2
+
+[epoch: 69]
+train_loss: 0.2072
+lr: 0.003415
+dice coefficient: 0.902
+global correct: 98.9
+average row correct: ['99.5', '90.4']
+IoU: ['98.8', '85.0']
+mean IoU: 91.9
+
+[epoch: 70]
+train_loss: 0.2084
+lr: 0.003312
+dice coefficient: 0.899
+global correct: 98.8
+average row correct: ['99.4', '91.0']
+IoU: ['98.8', '84.7']
+mean IoU: 91.7
+
+[epoch: 71]
+train_loss: 0.2059
+lr: 0.003209
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.6', '90.2']
+IoU: ['98.8', '85.5']
+mean IoU: 92.1
+
+[epoch: 72]
+train_loss: 0.2066
+lr: 0.003106
+dice coefficient: 0.903
+global correct: 98.9
+average row correct: ['99.5', '90.4']
+IoU: ['98.8', '85.3']
+mean IoU: 92.1
+
+[epoch: 73]
+train_loss: 0.2041
+lr: 0.003002
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.5', '90.5']
+IoU: ['98.8', '85.4']
+mean IoU: 92.1
+
+[epoch: 74]
+train_loss: 0.2037
+lr: 0.002898
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.5', '90.8']
+IoU: ['98.8', '85.4']
+mean IoU: 92.1
+
+[epoch: 75]
+train_loss: 0.2029
+lr: 0.002793
+dice coefficient: 0.903
+global correct: 98.9
+average row correct: ['99.6', '90.4']
+IoU: ['98.8', '85.5']
+mean IoU: 92.2
+
+[epoch: 76]
+train_loss: 0.2010
+lr: 0.002688
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.5', '91.1']
+IoU: ['98.8', '85.3']
+mean IoU: 92.1
+
+[epoch: 77]
+train_loss: 0.2009
+lr: 0.002583
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.5', '90.7']
+IoU: ['98.8', '85.5']
+mean IoU: 92.1
+
+[epoch: 78]
+train_loss: 0.1995
+lr: 0.002477
+dice coefficient: 0.905
+global correct: 98.9
+average row correct: ['99.5', '91.4']
+IoU: ['98.8', '85.5']
+mean IoU: 92.2
+
+[epoch: 79]
+train_loss: 0.1999
+lr: 0.002371
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.5', '90.8']
+IoU: ['98.8', '85.5']
+mean IoU: 92.2
+
+[epoch: 80]
+train_loss: 0.1991
+lr: 0.002264
+dice coefficient: 0.903
+global correct: 98.9
+average row correct: ['99.5', '90.7']
+IoU: ['98.8', '85.5']
+mean IoU: 92.1
+
+[epoch: 81]
+train_loss: 0.1978
+lr: 0.002156
+dice coefficient: 0.905
+global correct: 98.9
+average row correct: ['99.5', '90.7']
+IoU: ['98.8', '85.4']
+mean IoU: 92.1
+
+[epoch: 82]
+train_loss: 0.1985
+lr: 0.002048
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.5', '91.4']
+IoU: ['98.8', '85.4']
+mean IoU: 92.1
+
+[epoch: 83]
+train_loss: 0.1972
+lr: 0.001939
+dice coefficient: 0.903
+global correct: 98.9
+average row correct: ['99.6', '90.2']
+IoU: ['98.8', '85.4']
+mean IoU: 92.1
+
+[epoch: 84]
+train_loss: 0.1959
+lr: 0.001830
+dice coefficient: 0.903
+global correct: 98.9
+average row correct: ['99.5', '91.1']
+IoU: ['98.8', '85.2']
+mean IoU: 92.0
+
+[epoch: 85]
+train_loss: 0.1956
+lr: 0.001720
+dice coefficient: 0.902
+global correct: 98.9
+average row correct: ['99.5', '90.9']
+IoU: ['98.8', '85.2']
+mean IoU: 92.0
+
+[epoch: 86]
+train_loss: 0.1938
+lr: 0.001609
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.5', '91.2']
+IoU: ['98.8', '85.4']
+mean IoU: 92.1
+
+[epoch: 87]
+train_loss: 0.1935
+lr: 0.001497
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.5', '90.9']
+IoU: ['98.8', '85.5']
+mean IoU: 92.2
+
+[epoch: 88]
+train_loss: 0.1934
+lr: 0.001384
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.6', '90.2']
+IoU: ['98.8', '85.4']
+mean IoU: 92.1
+
+[epoch: 89]
+train_loss: 0.1923
+lr: 0.001270
+dice coefficient: 0.903
+global correct: 98.9
+average row correct: ['99.5', '90.5']
+IoU: ['98.8', '85.4']
+mean IoU: 92.1
+
+[epoch: 90]
+train_loss: 0.1920
+lr: 0.001155
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.5', '90.9']
+IoU: ['98.8', '85.4']
+mean IoU: 92.1
+
+[epoch: 91]
+train_loss: 0.1914
+lr: 0.001039
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.5', '90.6']
+IoU: ['98.8', '85.5']
+mean IoU: 92.1
+
+[epoch: 92]
+train_loss: 0.1902
+lr: 0.000922
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.6', '90.3']
+IoU: ['98.8', '85.5']
+mean IoU: 92.2
+
+[epoch: 93]
+train_loss: 0.1902
+lr: 0.000802
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.5', '90.6']
+IoU: ['98.8', '85.5']
+mean IoU: 92.2
+
+[epoch: 94]
+train_loss: 0.1898
+lr: 0.000681
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.6', '90.2']
+IoU: ['98.8', '85.4']
+mean IoU: 92.1
+
+[epoch: 95]
+train_loss: 0.1889
+lr: 0.000557
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.6', '90.4']
+IoU: ['98.8', '85.5']
+mean IoU: 92.1
+
+[epoch: 96]
+train_loss: 0.1886
+lr: 0.000430
+dice coefficient: 0.905
+global correct: 98.9
+average row correct: ['99.6', '90.4']
+IoU: ['98.8', '85.5']
+mean IoU: 92.2
+
+[epoch: 97]
+train_loss: 0.1883
+lr: 0.000298
+dice coefficient: 0.905
+global correct: 98.9
+average row correct: ['99.5', '90.6']
+IoU: ['98.8', '85.5']
+mean IoU: 92.2
+
+[epoch: 98]
+train_loss: 0.1881
+lr: 0.000160
+dice coefficient: 0.905
+global correct: 98.9
+average row correct: ['99.6', '90.4']
+IoU: ['98.8', '85.6']
+mean IoU: 92.2
+
+[epoch: 99]
+train_loss: 0.1883
+lr: 0.000000
+dice coefficient: 0.904
+global correct: 98.9
+average row correct: ['99.6', '90.4']
+IoU: ['98.8', '85.5']
+mean IoU: 92.2
+

@@ -3,11 +3,6 @@ save_weights/
 *.pth
 *.pt
 
-# TensorBoard logs
-runs/
-
-# Result files
-results_fives_*.txt
 
 # Python cache
 __pycache__/
